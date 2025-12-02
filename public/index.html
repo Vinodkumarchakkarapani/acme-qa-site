@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Acme QA Automation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">Acme QA</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Robotics QA Automation</h1>
+      <p>Telemetry validation, error diagnostics, and professional dashboards for modern organizations.</p>
+      <a href="#contact" class="btn-primary">Book a Demo</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>We specialize in QA automation frameworks for robotics telemetry and diagnostics, helping organizations ensure reliability and performance.</p>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <h2>Our Features</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Telemetry Validation</h3>
+        <p>Real-time checks and alerts for robotics systems.</p>
+      </div>
+      <div class="card">
+        <h3>Error Diagnostics</h3>
+        <p>Scenario-driven analysis to identify root causes quickly.</p>
+      </div>
+      <div class="card">
+        <h3>Visual Dashboards</h3>
+        <p>Clear layouts and fast iterations for system validation.</p>
+      </div>
+    </div>
+    <button id="load-data" class="btn-secondary">Load Sample Telemetry</button>
+    <pre id="data"></pre>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form id="contact-form" class="form">
+      <label>Name <input type="text" name="name" required /></label>
+      <label>Email <input type="email" name="email" required /></label>
+      <label>Message <textarea name="message" rows="4" required></textarea></label>
+      <button type="submit" class="btn-primary">Send</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Acme QA Automation. All rights reserved.</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
