@@ -1,19 +1,13 @@
 {
-  "name": "sample_project",
+  "name": "yaashvi-atoz",
   "version": "1.0.0",
-  "description": "Single page website with frontend and backend using Express",
+  "description": "Amazon-style ecommerce homepage for Yaashvi AtoZ",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node server.js"
   },
-  "author": "Rekha",
-  "license": "MIT",
   "dependencies": {
     "express": "^4.18.2",
     "cors": "^2.8.5"
-  },
-  "devDependencies": {
-    "nodemon": "^3.0.1"
   }
 }
